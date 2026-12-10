@@ -72,12 +72,17 @@ sounds are in the free download on itch.io.
 
 ## Full pack
 
-**[Crisp Cozy on itch.io](https://anipixels.itch.io/crisp-cozy)** has **261 sounds** - these 20 and 241 more, as WAV and OGG: Buttons (44), Toggles (24),
-Feedback (29), Notifications (21), Menus (18), Rewards (23), Pickups (27), Shop (12), Text (25) and Cozy Actions (38: harvest,
-dig, cat purr, bird chirps, cooking, fishing, footsteps, door chimes...). Anything heard often has 2-5 variations, errors stay
-gentle (no buzzers), and the star, combo, slider and countdown sounds climb the same scale.
+**[Crisp Cozy on itch.io](https://anipixels.itch.io/crisp-cozy)** ($5.99) has **1,363 sounds across 30 tidy folders** — these 20 plus 1,343 more, including 36 seamless loops (**25 stereo 12-14 s ambience loops**), 11 dialogue voices, decorating, cafe counter, weather, seasons, cozy magic, critters, seaside and festivals. Ships native **48 kHz / 24-bit WAV studio masters**, 44.1/16 WAV, OGG Vorbis, `sounds.csv`, an offline searchable `CATALOG.html` browser, a Godot 4 `CrispCozy` sound bank (`AudioStreamRandomizer`), and a starter `Unity/CrispSoundBank.cs` C# script.
 
-Or get every Crisp pack in one bundle: [Crisp Everything Bundle](https://itch.io/s/203391/crisp-everything-bundle).
+Or save with bundles: get all 10 Crisp SFX packs in the [Crisp Complete SFX Bundle](https://itch.io/s/229392/crisp-complete-sfx-bundle) ($12.99, normally $56.90) or all 24 packs in the [Crisp Everything Bundle](https://itch.io/s/203391/crisp-everything-bundle) ($17.99, normally $145.76).
+
+## Free browser tools & Godot 4 guides
+
+- [UI sound board](https://anipixels.github.io/tools/ui-sound-board/) — search and play 206 free SFX samplers in browser
+- [SFX pitch & variation studio](https://anipixels.github.io/tools/sfx-pitch-studio/) — test semitone shifts, random pitch jitter and copy Godot 4 / Unity code
+- [Sprite sheet grid & FPS inspector](https://anipixels.github.io/tools/sprite-sheet-inspector/) — slice grids, inspect origin crosshairs and preview animation speed
+- [Audio loudness & loop-seam checker](https://anipixels.github.io/tools/audio-loop-checker/) — measure peak dBFS, RMS, dead air and loop-seam joins locally
+- [How-to guides](https://anipixels.github.io/guides/) — 19 tested step-by-step tutorials for Godot 4, Unity (C#) and Ren'Py 8
 
 ## Godot version
 
